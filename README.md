@@ -39,4 +39,4 @@ Use `npm run dev` for development.
 License
 -------
 
-MIT
+MIT. 
